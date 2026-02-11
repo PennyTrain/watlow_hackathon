@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Watlow Hackathon 2026</title>
+
+    <!-- Bootstrap 5 ONLY (removed Bootstrap 3 to prevent conflicts/overflow) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous" />
+
+    <!-- Your stylesheet (keep only one reference if both point to the same file) -->
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+</head>
+
+<body>
+    <!-- Banner -->
+    <section>
+        <div class="banner">
+            <div class="container">
+                <div class="row">
+                    <div class="col text-center">
+                        <h1 class="banner-title">Join the Watlow Hackathon 2026!</h1>
+
+                        <p class="banner-text">
+                            A 4-day challenge where your problem-solving, teamwork and creativity are put to the test
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About the Challenge (FIXED: rows wrapped in container to prevent horizontal scroll) -->
+    <section class="challenge">
+        <div class="container">
+            <div class="row">
+                <div class="col text-center">
+                    <h2 class="subhead">About the Challenge</h2>
+                </div>
+            </div>
+
+            <div class="row align-items-center challenge-content">
+                <div class="col-md-6 mb-3 mb-md-0">
+                    <img src="./assets/images/iStock-1438294053.jpg" alt="Hackathon challenge"
+                        class="img-fluid challenge-img" />
+                </div>
+
+                <div class="col-md-6">
+                    <p class="challenge-text">
+                        We’re looking for students to design a technical escape room using Watlow products,
+                        for permanent installation in Worthing and use at trade shows.<br />
+                        Work in teams to solve real engineering &amp; software problems<br />
+                        A chance to show your skills to industry professionals<br />
+                        Great for CVs + potential pathways into the Watlow graduate scheme
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="my-5">
+        <div class="container">
+            <div class="row g-4">
+
+                <div class="col-md-6">
+                    <div class="box p-4 h-100">
+                        <h2 class="section-title">Event Details</h2>
+
+                        <ul class="list mt-3">
+                            <li>March 30th - April 2nd, 2026</li>
+                            <li>Hosted by Watlow</li>
+                            <li>Lunch Provided</li>
+                            <li>Open to graduating students from Sussex, Southampton, Surrey</li>
+                            <li>Bring your own devices if possible, spare laptops will be available</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="box p-4 h-100">
+                        <h2 class="section-title">How to Apply</h2>
+
+                        <p class="mt-3 mb-0">
+                            Spaces are limited to just 12 participants.<br />
+                            Upload your CV to apply.
+
+                        </p>
+                        <button class="btn btn-primary">Apply Here</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Cards -->
+    <!-- <section class="my-5">
+        <div class="container">
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4">
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="./assets/images/iStock-1305875760.jpg" class="card-img-top" alt="Food services" />
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Food Services</h5>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="./assets/images/iStock-1162175897.jpg" class="card-img-top" alt="Heat treatment" />
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Heat Treatment</h5>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="./assets/images/MAIN IMAGE BANNER shutterstock_715861513 (modified_no numbers right-hand side).jpg"
+                            class="card-img-top" alt="Life sciences" />
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Life Sciences</h5>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="./assets/images/iStock-1223150089 (1).jpg" class="card-img-top"
+                            alt="Semiconductor processing" />
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Semiconductor Processing</h5>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="./assets/images/iStock-637785818.jpg" class="card-img-top"
+                            alt="Clinical diagnostic equipment" />
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Clinical Diagnostic Equipment</h5>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="./assets/images/iStock-1337173750.jpg" class="card-img-top"
+                            alt="Energy and environment" />
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Energy and Environment</h5>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="./assets/images/iStock-1337173750.jpg" class="card-img-top" alt="Aerospace" />
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Aerospace</h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Font Awesome -->
+    <script src="https://kit.fontawesome.com/f302dda9d1.js" crossorigin="anonymous"></script>
+
+    <!-- Bootstrap Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+
+    <!-- Your JS -->
+    <script src="./assets/js/script.js"></script>
+</body>
+
+</html>
